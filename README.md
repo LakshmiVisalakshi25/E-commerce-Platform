@@ -1,36 +1,229 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🛒 Production-Ready E-commerce Platform
 
-## Getting Started
+A modern, production-ready e-commerce platform built with Next.js, TypeScript, Tailwind CSS, Zustand, and SWR. The application demonstrates advanced rendering strategies including Static Site Generation (SSG), Server-Side Rendering (SSR), Incremental Static Regeneration (ISR), and Client-Side Rendering (CSR).
 
-First, run the development server:
+## 🚀 Features
+
+### Home Page (SSG)
+
+* Hero section
+* Featured products
+* Responsive product grid
+* Fast static page generation
+
+### Product Listing Page (SSR)
+
+* Server-side rendered products
+* Category filtering
+* Price sorting
+* Rating sorting
+
+### Product Detail Page (SSG + ISR)
+
+* Dynamic product pages
+* Product description
+* Product images
+* Ratings and pricing
+* Incremental Static Regeneration
+
+### Shopping Cart (CSR)
+
+* Add products to cart
+* Remove products
+* Increase/decrease quantity
+* Persistent cart using Zustand and Local Storage
+
+### Wishlist
+
+* Add products to wishlist
+* Persistent wishlist storage
+* Dedicated wishlist page
+
+### Search
+
+* Product search
+* Server-rendered search results
+* Search page integration
+
+### User Account
+
+* Profile section
+* Wishlist management
+* Order history section
+
+### Checkout Flow
+
+* Multi-step checkout process
+* Shipping information
+* Billing information
+* Payment information
+
+### SEO
+
+* Dynamic metadata
+* Sitemap generation
+* Robots.txt
+* JSON-LD structured data
+
+---
+
+## 🏗️ Rendering Strategy
+
+| Page             | Strategy  |
+| ---------------- | --------- |
+| Home             | SSG       |
+| Products Listing | SSR       |
+| Product Detail   | SSG + ISR |
+| Cart             | CSR       |
+| Checkout         | CSR       |
+| Search           | SSR       |
+| Account          | SSR       |
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+
+* Next.js 16
+* React
+* TypeScript
+* Tailwind CSS
+
+### State Management
+
+* Zustand
+
+### Data Fetching
+
+* SWR
+* Axios
+
+### Testing
+
+* Jest
+* React Testing Library
+* Playwright
+
+### SEO & Performance
+
+* Next.js Metadata API
+* Sitemap
+* Robots.txt
+* JSON-LD
+
+---
+
+## 📁 Project Structure
+
+```text
+app/
+├── account
+├── cart
+├── checkout
+├── products
+│   └── [id]
+├── search
+├── layout.tsx
+└── page.tsx
+
+components/
+features/
+hooks/
+lib/
+services/
+store/
+tests/
+types/
+```
+
+---
+
+## ⚙️ Installation
+
+Clone the repository:
+
+```bash
+git clone <repository-url>
+cd ecommerce-platform
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Application URL:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```text
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 🧪 Testing
 
-To learn more about Next.js, take a look at the following resources:
+Run Jest tests:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+npm test
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Run Playwright tests:
 
-## Deploy on Vercel
+```bash
+npx playwright test
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 📦 Production Build
+
+Build the application:
+
+```bash
+npm run build
+```
+
+Start production server:
+
+```bash
+npm start
+```
+
+---
+
+## 📈 Performance Goals
+
+* Lighthouse Performance Score ≥ 90
+* Accessibility Score ≥ 90
+* SEO Score ≥ 90
+* Best Practices Score ≥ 90
+
+---
+
+## 🔮 Future Improvements
+
+* Authentication (NextAuth.js)
+* Payment Gateway Integration
+* Product Reviews API
+* Advanced Search Autocomplete
+* Order Management System
+* Admin Dashboard
+
+---
+
+## 👩‍💻 Author
+
+Lakshmi Visalakshi
+
+B.Tech Computer Science & Engineering
+
+Aditya University
